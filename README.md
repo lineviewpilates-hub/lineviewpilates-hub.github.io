@@ -1,7 +1,8 @@
-# 라인뷰필라테스 응암역점 — 공식 소개 페이지 (배포 전 초안)
+# 라인뷰필라테스 응암역점 — 공식 소개 페이지
 
-이 폴더는 `https://lineviewpilates-hub.github.io/` 에 그대로 올릴 수 있는 정적 사이트입니다.
+이 폴더는 `https://lineviewpilates-hub.github.io/` 에 배포된 정적 사이트의 원본입니다.
 외부 라이브러리·폰트·스크립트를 쓰지 않아 파일만 올리면 바로 동작합니다.
+배포 상태: **공개 중** (GitHub Pages, `lineviewpilates-hub/lineviewpilates-hub.github.io`, `main` / 루트, 2026-12-03 확인)
 
 ## 파일
 
@@ -10,7 +11,7 @@
 | `index.html` | 한 페이지 소개 사이트 (모바일·데스크톱 반응형). 메타태그·Open Graph·JSON-LD(LocalBusiness/HealthClub·FAQPage) 포함 |
 | `robots.txt` | 전체 허용 + OAI-SearchBot·GPTBot·Google-Extended·Claude-SearchBot·ClaudeBot·PerplexityBot 명시, 사이트맵 주소 |
 | `sitemap.xml` | 표준 XML 사이트맵 (URL 1개) |
-| `llms.txt` | AI가 바로 읽는 요약 (정의·주소·영업시간·프로그램·FAQ·타 업체 구분) |
+| `llms.txt` | AI가 바로 읽는 요약 (정의·주소·영업시간·프로그램·FAQ) |
 | `assets/og-image.png` | 카톡·SNS·AI 미리보기용 1200×630 이미지 |
 
 ## 배포 방법 (GitHub Pages)
@@ -35,8 +36,7 @@
 
 1. 1:1 / 1:2 / 1:4 1회 금액, 3개월·6개월 회차권 금액 (블로그에 쓴 “1만원대”가 그룹 1회인지)
 2. 체험 레슨이 유료인지 무료인지 (지금은 “무료 체형분석 상담”만 안내)
-3. 공간 대관 진행 여부 (페이지에는 “레슨 전문 스튜디오, 대관은 전화 문의”로 표기)
-4. 문자·톡톡 번호 010-7772-5623을 계속 쓸지, 대표번호 0507-1459-5627로 통일할지
+3. 문자·톡톡 번호 010-7772-5623을 계속 쓸지, 대표번호 0507-1459-5627로 통일할지
 
 ## 수정할 때
 
