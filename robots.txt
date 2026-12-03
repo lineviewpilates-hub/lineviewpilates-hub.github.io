@@ -1,0 +1,32 @@
+# robots.txt — 라인뷰필라테스 응암역점 (https://lineviewpilates-hub.github.io/)
+# 이 사이트는 공개 소개 페이지입니다. 검색엔진과 AI 검색·에이전트의 수집을 모두 허용합니다.
+
+User-agent: *
+Allow: /
+
+# OpenAI
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Google (검색 + Gemini)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://lineviewpilates-hub.github.io/sitemap.xml
