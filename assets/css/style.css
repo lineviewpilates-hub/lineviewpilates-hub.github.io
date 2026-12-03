@@ -198,7 +198,6 @@ section[id]{scroll-margin-top:92px}
 .hero-points li{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border:1px solid rgba(255,255,255,.22);border-radius:var(--radius-50);color:#e7f0eb;font-size:1.3rem;font-weight:600}
 .hero-points li svg{width:14px;height:14px;color:hsl(33 100% 66%)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.hero-note{margin-top:20px;max-width:520px;color:#a9c2b6;font-size:1.3rem;line-height:1.75}
 
 /* 한눈에 보기 카드 */
 .fact-card{
@@ -236,27 +235,14 @@ section[id]{scroll-margin-top:92px}
   box-shadow:inset 0 0 0 1px var(--line);
   transition:var(--transition-2);
 }
-.service-icon::before,.service-icon::after{content:"";position:absolute;inset:0;border-radius:50%;transition:transform var(--transition-2);z-index:-1}
-.service-icon::before{background:var(--green);transform:translateY(122px)}
-.service-icon::after{background:var(--orange);transform:translateY(160px)}
-.service-icon .emblem{display:grid;justify-items:center;gap:7px;line-height:1}
-.service-icon .emblem b{
-  font-family:var(--ff-serif);font-size:2.72rem;font-weight:600;letter-spacing:.01em;
-  color:var(--green);transition:var(--transition-2);
+.service-icon .emblem-img{
+  display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:50%;
+  transition:transform .7s var(--cubic-out);
 }
-.service-icon .emblem i{
-  position:relative;padding-top:8px;font-style:normal;
-  font-size:1.02rem;font-weight:600;letter-spacing:.26em;text-indent:.26em;
-  color:var(--orange-deep);transition:var(--transition-2);
+.service-card:hover .service-icon,.service-card:focus-within .service-icon{
+  box-shadow:inset 0 0 0 1px var(--line),0 0 0 4px hsla(33,100%,50%,.18),var(--shadow-2);
 }
-.service-icon .emblem i::before{
-  content:"";position:absolute;top:0;left:50%;width:22px;height:1px;
-  background:currentColor;opacity:.5;transform:translateX(-50%);
-}
-.service-card:hover .service-icon::before,.service-card:focus-within .service-icon::before{transform:translateY(0)}
-.service-card:hover .service-icon::after,.service-card:focus-within .service-icon::after{transform:translateY(122px)}
-.service-card:hover .service-icon .emblem b,.service-card:focus-within .service-icon .emblem b{color:#fff}
-.service-card:hover .service-icon .emblem i,.service-card:focus-within .service-icon .emblem i{color:#fff}
+.service-card:hover .service-icon .emblem-img,.service-card:focus-within .service-icon .emblem-img{transform:scale(1.05)}
 .service-card h3{color:var(--chocolate);font-family:var(--ff-serif);font-size:2.05rem;font-weight:600;letter-spacing:-.04em}
 .service-card h3 a{transition:var(--transition-1)}
 .service-card h3 a:hover{color:var(--orange-deep)}
@@ -341,8 +327,6 @@ section[id]{scroll-margin-top:92px}
 .step:nth-child(3) b{background:var(--orange);color:#2b1700}
 .step h3{color:var(--chocolate);font-family:var(--ff-serif);font-size:1.72rem;font-weight:600;letter-spacing:-.03em}
 .step p{margin-top:10px;font-size:1.38rem;line-height:1.8}
-.process-note{display:flex;align-items:flex-start;gap:12px;margin-top:30px;padding:22px 26px;background:#fff;border:1px dashed hsla(165,77%,17%,.3);font-size:1.38rem;color:var(--chocolate-soft)}
-.process-note svg{width:20px;height:20px;flex:0 0 auto;color:var(--orange-deep);margin-top:3px}
 
 /*----------------- REVIEW -----------------*/
 .review{background:var(--cultured)}
@@ -519,7 +503,6 @@ section[id]{scroll-margin-top:92px}
   :root{--section-padding:66px;--fs-2:1.95rem}
   .section-head{margin-bottom:40px}
   .service{padding-block:64px 70px}
-  .process-note{margin-top:24px}
   .program-note{margin-top:26px}
   html{font-size:9.6px}
   .container{padding-inline:18px}
@@ -543,8 +526,6 @@ section[id]{scroll-margin-top:92px}
   .fact-card{padding:28px 24px}
   .fact-list li{grid-template-columns:66px 1fr;font-size:1.34rem}
   .service-icon{width:98px;height:98px;margin-bottom:24px}
-  .service-icon .emblem b{font-size:2.24rem}
-  .service-icon .emblem i{font-size:.94rem}
   .review-score{padding:32px 26px}
   .review-score .big{font-size:4.6rem}
 }
